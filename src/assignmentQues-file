@@ -1,0 +1,28 @@
+
+aug11-Assignment 
+Today Assignment;
+
+Create an Angular application 
+with three components: home, about, and contact. 
+
+Configure the app-routing.module.ts file so that navigating to / loads the HomeComponent, /about loads the AboutComponent, and /contact loads the ContactComponent. 
+
+In the Home page, add two buttons — one that navigates to the About page and another that navigates to the Contact page. 
+
+In the About page, add a button to navigate back to Home and another to navigate to Contact. 
+
+In the Contact page, add a button to navigate back to Home. 
+
+
+Implement these navigations using Angular Router’s routerLink directive.
+
+ Ensure that there is a wildcard route (**) that redirects any unknown URL to the Home page. 
+Style each page with simple CSS so that the page title is centered and the buttons are styled consistently.
+
+
+
+………………..
+
+
+ 
+
